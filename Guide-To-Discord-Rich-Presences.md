@@ -1,9 +1,7 @@
-# Guide To Discord Rich Presences
-
-## About Me
+# About Me
 Beastman9095 also known as Beastman#1937, have been a staff in the Ham5teak Network since June 2020. have learned most of the things I know there. No prior experience with C# before this project, minor with C++ and intermediate experience with JavaScript.
 
-## Discord Rich Presences
+# Discord Rich Presences
 
 ### Basic Summary
 Discord rich presences are for people to show what they're doing on discord. It has support for many apps/games. Custom rich presences, which this project is for allow you to show any app/game you want to. 
